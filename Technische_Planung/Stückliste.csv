@@ -1,0 +1,14 @@
+Position;Bezeichnung;Menge;Einheit;Material / Abmessungen;Fertigung / Montage
+01;Bodenplatte;1;Stk.;MDF, Ø 500 × 19 mm;Kreis zuschneiden. Dient als Grundplatte für die vier Rahmenbögen.
+02;Rahmenbogen;4;Stk.;MDF, 40 × 20 mm Querschnitt;CNC-fräsen und auf die Bodenplatte leimen. Radius und Bogenlänge sind offen.
+03;Deckel mit Sternlöchern;1;Stk.;MDF, Ø 500 × 3 mm;Aussenkontur, Mondöffnung und Sternlöcher lasern. Deckel auf den Rahmenbögen montieren.
+04;Leuchtmond;1;Stk.;Transparentes PLA, Ø 240 × 2 mm;3D-drucken, bündig zur Deckeloberseite einsetzen und einkleben.
+05;Beweglicher Abdeckmond;1;Stk.;Schwarzes PLA, Ø 240 × 5 mm;3D-drucken und mit dem Servoantrieb verbinden.
+06;LED-Band;1;Stk.;Länge, Spannung und Leistung offen;Am oberen Innenrand ankleben. Beleuchtet den Leuchtmond und die Sternlöcher.
+07;Servomotor;1;Stk.;Typ, Drehmoment und Stellwinkel offen;Bewegt den Abdeckmond. Auswahl anhand von Drehpunkt, Stellweg und Last.
+08;Servohalterung und Anlenkung;1;Satz;Ausführung offen;Servo am Rahmen befestigen und mit dem Abdeckmond verbinden.
+09;Steuerplatine;1;Stk.;«Pi Nano», genaues Modell offen;Steuert die Servopositionen.
+10;Stromversorgung und Verdrahtung;1;Satz;Spannung und Strombedarf offen;Auf LED-Band, Servo und Steuerplatine abstimmen.
+11;Holzleim;Nach Bedarf;;Für MDF;Rahmenbögen mit der Bodenplatte verleimen.
+12;Klebstoff für Leuchtmond;Nach Bedarf;;Für PLA und MDF geeignet;Leuchtmond mit dem Deckel oder seiner Auflage verkleben.
+13;Deckelbefestigung und Mondauflage;Nach Bedarf;;Ausführung offen;Deckel auf den Bögen befestigen und Leuchtmond bündig zur Deckeloberseite halten.
