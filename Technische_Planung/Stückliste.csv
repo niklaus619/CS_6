@@ -1,8 +1,8 @@
 Position;Bezeichnung;Menge;Einheit;Material / Abmessungen;Fertigung / Montage
 01;Bodenplatte;1;Stk.;MDF, Ø 500 × 19 mm;Kreis zuschneiden. Dient als Grundplatte für die vier Rahmenbögen.
-02;Rahmenbogen;4;Stk.;MDF, 40 × 20 mm Querschnitt;CNC-fräsen und auf die Bodenplatte leimen. Radius und Bogenlänge sind offen.
+02;Rahmenbogen;4;Stk.;MDF, 40 × 20 mm Querschnitt (155*715 pro Bogen);CNC-fräsen und auf die Bodenplatte leimen. Radius und Bogenlänge sind offen.
 03;Deckel mit Sternlöchern;1;Stk.;MDF, Ø 500 × 3 mm;Aussenkontur, Mondöffnung und Sternlöcher lasern. Deckel auf den Rahmenbögen montieren.
-04;Leuchtmond;1;Stk.;Transparentes PLA, Ø 240 × 2 mm;3D-drucken, bündig zur Deckeloberseite einsetzen und einkleben.
+04;Leuchtmond;1;Stk.;PLA transparentgrau, Filament-Ø 1,75 mm, Bauteil Ø 240 × 2 mm;3D-drucken, bündig zur Deckeloberseite einsetzen und einkleben.
 05;Beweglicher Abdeckmond;1;Stk.;Schwarzes PLA, Ø 240 × 5 mm;3D-drucken und mit dem Servoantrieb verbinden.
 06;LED-Band;1;Stk.;Länge, Spannung und Leistung offen;Am oberen Innenrand ankleben. Beleuchtet den Leuchtmond und die Sternlöcher.
 07;Servomotor;1;Stk.;Typ, Drehmoment und Stellwinkel offen;Bewegt den Abdeckmond. Auswahl anhand von Drehpunkt, Stellweg und Last.
